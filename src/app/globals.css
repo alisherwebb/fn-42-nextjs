@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer utilities {
+ .container {
+    @apply mx-auto px-6
+ }
+}
+
+@layer base {
+ body {
+   @apply min-h-screen flex flex-col
+ }
+}
