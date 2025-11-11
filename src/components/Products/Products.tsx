@@ -10,7 +10,7 @@ async function Products() {
   const { products } = await getData();
       return (
     <div className="container pt-6">
-      <ul className="gap-4 w-full grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 p-4 ">
+      <ul className="gap-4 w-full grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 p-4 ">
         {products.map((product: IProduct) => {
           return <Product key={product.id} product={product} />;
         })}
